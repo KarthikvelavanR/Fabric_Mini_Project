@@ -1,0 +1,32 @@
+[
+    {
+        "p_rel_url" : "KarthikvelavanR/Fabric_Mini_Project/refs/heads/main/data/country_master.csv",
+        "p_sink_folder" : "Country_Master",
+        "p_sink_file" : "Country_Master.csv"
+    },
+    {
+        "p_rel_url" : "KarthikvelavanR/Fabric_Mini_Project/refs/heads/main/data/customer.csv",
+        "p_sink_folder" : "Customer",
+        "p_sink_file" : "Customer.csv"
+    },
+    {
+        "p_rel_url" : "KarthikvelavanR/Fabric_Mini_Project/refs/heads/main/data/employee.csv",
+        "p_sink_folder" : "Employee",
+        "p_sink_file" : "Employee.csv"
+    },
+    {
+        "p_rel_url" : "KarthikvelavanR/Fabric_Mini_Project/refs/heads/main/data/fx_rate.csv",
+        "p_sink_folder" : "Fix_Rate",
+        "p_sink_file" : "Fix_Rate.csv"
+    },
+    {
+        "p_rel_url" : "KarthikvelavanR/Fabric_Mini_Project/refs/heads/main/data/opportunity.csv",
+        "p_sink_folder" : "Opportunity",
+        "p_sink_file" : "Opportunity.csv"
+    },
+    {
+        "p_rel_url" : "KarthikvelavanR/Fabric_Mini_Project/refs/heads/main/data/product.csv",
+        "p_sink_folder" : "Product",
+        "p_sink_file" : "Product.csv"
+    }
+]
